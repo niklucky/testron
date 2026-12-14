@@ -2,6 +2,7 @@
   "name": "@testron/cli",
   "version": "0.1.0",
   "description": "Synchronize Playwright tests with Testron",
+  "license": "MIT",
   "type": "module",
   "bin": {
     "testron": "dist/cli.js"
